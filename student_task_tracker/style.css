@@ -1,0 +1,175 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+h1 {
+    text-align: center;
+    color: #173354;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.statistics {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.stat {
+    flex: 1;
+    background: #f1f5f9;
+    padding: 15px 5px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #dbe3ed;
+}
+
+.stat h2 {
+    margin-bottom: 8px;
+    color: #2563eb;
+}
+
+#completed {
+    color: #16a34a;
+}
+
+#pending {
+    color: #ea580c;
+}
+
+.progress-section {
+    margin-bottom: 25px;
+}
+
+.progress-section p {
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: #16a34a;
+    transition: width 0.3s;
+}
+
+.input-container,
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    min-width: 0;
+}
+
+input[type="text"] {
+    flex: 1;
+    width: 100%;
+}
+
+button {
+    padding: 10px 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #cbd5e1;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.task-title {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.completed .task-title {
+    text-decoration: line-through;
+    color: #64748b;
+}
+
+.status {
+    font-size: 12px;
+    color: #ea580c;
+}
+
+.completed .status {
+    color: #16a34a;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+#message {
+    text-align: center;
+    margin: 12px 0;
+    color: #475569;
+}
+
+#message.error {
+    color: #dc2626;
+}
+
+@media (max-width: 500px) {
+    .controls {
+        flex-direction: column;
+    }
+
+    .task {
+        flex-wrap: wrap;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
