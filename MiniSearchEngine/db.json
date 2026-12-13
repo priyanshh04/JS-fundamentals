@@ -1,0 +1,74 @@
+{
+  "contents": [
+      {
+          "id": 1,
+          "title": "JavaScript",
+          "category": "Programming Language",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+          "body": "JavaScript is a high-level programming language used to create dynamic and interactive websites.\n\nIt supports DOM manipulation, event handling, asynchronous programming, object-oriented programming and API integration.\n\nJavaScript can also be used for backend development through Node.js."
+      },
+      {
+          "id": 2,
+          "title": "Java Programming",
+          "category": "Programming Language",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg",
+          "body": "Java is an object-oriented programming language widely used in enterprise software and backend development.\n\nIt supports encapsulation, inheritance, polymorphism and abstraction.\n\nJava programs run on the Java Virtual Machine (JVM)."
+      },
+      {
+          "id": 3,
+          "title": "JavaScript DOM",
+          "category": "Web Development",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+          "body": "The Document Object Model represents an HTML document as a tree of objects.\n\nJavaScript uses the DOM to dynamically access, modify, create and remove HTML elements.\n\nCommon DOM methods include getElementById(), querySelector(), createElement() and appendChild()."
+      },
+      {
+          "id": 4,
+          "title": "JavaScript Fetch API",
+          "category": "Web API",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+          "body": "The Fetch API allows JavaScript applications to communicate with servers using HTTP requests.\n\nIt supports methods such as GET, POST, PUT, PATCH and DELETE.\n\nFetch returns a Promise and can be used with async and await."
+      },
+      {
+          "id": 5,
+          "title": "Python",
+          "category": "Programming Language",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+          "body": "Python is a high-level, interpreted programming language known for its simple syntax.\n\nIt is widely used in artificial intelligence, machine learning, data science, automation and backend development.\n\nPopular Python frameworks include Django, Flask and FastAPI."
+      },
+      {
+          "id": 6,
+          "title": "C# Programming",
+          "category": "Programming Language",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg",
+          "body": "C# is a modern, object-oriented programming language developed by Microsoft.\n\nIt is commonly used with .NET for developing web applications, desktop applications, REST APIs and games.\n\nC# supports LINQ, collections, interfaces and asynchronous programming."
+      },
+      {
+          "id": 7,
+          "title": "HTML",
+          "category": "Web Development",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
+          "body": "HTML stands for HyperText Markup Language.\n\nIt is used to define the structure of web pages using elements such as headings, paragraphs, images, links, forms and containers."
+      },
+      {
+          "id": 8,
+          "title": "CSS",
+          "category": "Web Development",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg",
+          "body": "CSS stands for Cascading Style Sheets.\n\nIt is used to control the appearance and layout of web pages.\n\nCSS supports responsive design, animations, Flexbox, Grid and visual styling."
+      },
+      {
+          "id": 9,
+          "title": "Angular",
+          "category": "Web Framework",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg",
+          "body": "Angular is a TypeScript-based web application framework developed by Google.\n\nIt supports component-based architecture, routing, dependency injection and data binding."
+      },
+      {
+          "id": 10,
+          "title": "Node.js",
+          "category": "JavaScript Runtime",
+          "image": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
+          "body": "Node.js is a JavaScript runtime environment that allows JavaScript to execute outside the browser.\n\nIt is commonly used to build backend applications, REST APIs and real-time systems."
+      }
+  ]
+}
