@@ -38,9 +38,9 @@ document.getElementById("result").innerText = isPrime(7);
 */
 
 // Universal output function
-const show = (value) => {
-    document.getElementById("result").innerText += value + "\n";
-};
+//const show = (value) => {
+  //  document.getElementById("result").innerText += value + "\n";
+//};
 
 /*
 // Addition
@@ -63,7 +63,7 @@ show(isEven(10));
 show("Hello World");
 */
 
-class Node{
+/*class Node{
     //#data
 
     constructor(data){
@@ -113,3 +113,36 @@ list.insertBegin(20);
 list.insertBegin(30);
 
 list.printList();
+*/
+
+const student={
+    name:'Rahul',
+    age:22
+}
+
+console.log(student);
+console.log(student.name);
+console.log(student.age);
+
+const studentData = {
+    name: 'Rahul',
+    age: 22,
+
+    display: function() {
+        console.log(this.name);
+        console.log(this.age);
+    }
+};
+
+studentData.display();
+
+const students = {
+    name: 'Rahul',
+    age: 22,
+
+    display() {
+        console.log(this.name, this.age);
+    }
+};
+
+students.display();

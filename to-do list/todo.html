@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do List</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eeeeee;
+        }
+
+        .container {
+            width: 400px;
+            max-width: 95%;
+            margin: 100px auto;
+            border: 2px solid black;
+            padding: 20px;
+            border-radius: 10px;
+            background: white;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .input-container {
+            display: flex;
+            gap: 10px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        input {
+            flex: 1;
+            min-width: 0;
+            padding: 10px;
+            border: 1px solid gray;
+        }
+
+        button {
+            padding: 10px;
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            max-height: 250px;
+            overflow-y: auto;
+        }
+
+        li {
+            background: #eeeeee;
+            border: 1px solid gray;
+            padding: 10px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        li span {
+            flex: 1;
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .delete-btn {
+            background: red;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>To-Do List</h2>
+
+        <ul id="taskList"></ul>
+
+        <div class="input-container">
+            <input type="text" id="taskInput"
+                   placeholder="Enter task">
+
+            <button onclick="addTask()">Add</button>
+        </div>
+
+    </div>
+
+    <script>
+        function addTask() {
+            let input = document.getElementById("taskInput");
+            let list = document.getElementById("taskList");
+    
+            if (input.value.trim() === "") {
+                return;
+            }
+    
+            let li = document.createElement("li");
+    
+            let span = document.createElement("span");
+            span.textContent = input.value.trim();
+    
+            let editBtn = document.createElement("button");
+            editBtn.textContent = "Edit";
+            editBtn.style.backgroundColor = "black";
+    
+            editBtn.onclick = function() {
+                let newTask = prompt("Edit task:", span.textContent);
+    
+                if (newTask !== null && newTask.trim() !== "") {
+                    span.textContent = newTask.trim();
+                }
+            };
+    
+            let btn = document.createElement("button");
+            btn.textContent = "Delete";
+            btn.className = "delete-btn";
+    
+            btn.onclick = function() {
+                li.remove();
+            };
+    
+            li.appendChild(span);
+            li.appendChild(editBtn);
+            li.appendChild(btn);
+    
+            list.appendChild(li);
+    
+            input.value = "";
+        }
+    </script>
+
+</body>
+</html>
